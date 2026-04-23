@@ -1,0 +1,336 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    display: flex;
+    background-color: #f8fafc;
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    height: 100vh;
+    background-color: #3d2b1f;
+    color: white;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 1.5rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.nav-item {
+    display: flex;
+    align-items: center;
+    padding: 16px;
+    text-decoration: none;
+    color: rgba(255, 255, 255, 0.7);
+    font-weight: 500;
+    border-radius: 8px;
+    transition: 0.3s;
+}
+
+.nav-item i {
+    margin-right: 15px;
+    width: 20px;
+}
+
+.nav-item:hover {
+    background-color: #5a4031;
+    color: white;
+}
+
+.nav-item.active {
+    background-color: #8b5e3c;
+    color: white;
+    font-weight: 600;
+}
+
+.logout-item {
+    margin-top: auto;
+    color: #ff7675;
+}
+
+.main-content {
+    margin-left: 240px;
+    width: calc(100% - 240px);
+}
+
+.topbar {
+    height: 64px;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 24px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.topbar h3 {
+    color: #3d2b1f;
+}
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.search-box {
+    position: relative;
+}
+
+.search-box input {
+    width: 250px;
+    height: 36px;
+    border-radius: 18px;
+    border: 1px solid #ddd;
+    padding: 0 15px 0 35px;
+    outline: none;
+}
+
+.search-box i {
+    position: absolute;
+    left: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #888;
+}
+
+.profile-pic {
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background-color: #3d2b1f;
+    overflow: hidden;
+    border: 2px solid #ddd;
+}
+
+.profile-pic img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.content-wrapper {
+    padding: 24px;
+}
+
+.greeting-card {
+    height: 100px;
+    background: linear-gradient(135deg, #3d2b1f, #8b5e3c);
+    border-radius: 16px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 0 30px;
+    color: white;
+    margin-bottom: 24px;
+}
+
+.greeting-card h1 {
+    font-size: 1.5rem;
+}
+
+.greeting-card p {
+    opacity: 0.9;
+    font-size: 0.9rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.stat-card {
+    height: 100px;
+    border-radius: 12px;
+    padding: 20px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.stat-card.blue {
+    background-color: #3d2b1f;
+}
+
+.stat-card.yellow {
+    background-color: #d4a373;
+}
+
+.stat-card.red {
+    background-color: #c0392b;
+}
+
+.stat-card.green {
+    background-color: #27ae60;
+}
+
+.stat-info h2 {
+    font-size: 1.5rem;
+}
+
+.stat-info p {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+.stat-card i {
+    font-size: 2rem;
+    opacity: 0.3;
+}
+
+.section-title {
+    margin-bottom: 15px;
+    color: #3d2b1f;
+    font-weight: 600;
+}
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 200px);
+    gap: 24px;
+    margin-bottom: 30px;
+}
+
+.book-card {
+    width: 200px;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    transform: translateY(-5px);
+}
+
+.book-cover {
+    height: 140px;
+    background-color: #eee;
+    width: 100%;
+    object-fit: cover;
+}
+
+.book-info {
+    padding: 12px;
+}
+
+.book-info h4 {
+    font-size: 0.9rem;
+    color: #3d2b1f;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.book-info p {
+    font-size: 0.75rem;
+    color: #888;
+    margin-bottom: 10px;
+}
+
+.btn-action {
+    width: 100%;
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 0.8rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    transition: 0.3s;
+}
+
+.btn-pinjam {
+    background-color: #3d2b1f;
+    color: white;
+}
+
+.btn-pinjam:hover {
+    background-color: #5a4031;
+}
+
+.btn-beli {
+    background-color: #f1f1f1;
+    color: #3d2b1f;
+}
+
+.btn-beli:hover {
+    background-color: #e2d2c1;
+}
+
+.history-card {
+    background: white;
+    border-radius: 16px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    text-align: left;
+    padding: 12px;
+    background-color: #f8f9fa;
+    color: #3d2b1f;
+    font-size: 0.85rem;
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.85rem;
+    color: #555;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 0.7rem;
+    font-weight: 600;
+}
+
+.badge.dipinjam {
+    background-color: #e3f2fd;
+    color: #1565c0;
+}
+
+.badge.terlambat {
+    background-color: #ffebee;
+    color: #c62828;
+}
+
+.badge.selesai {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+}
